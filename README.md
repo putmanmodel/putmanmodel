@@ -14,6 +14,7 @@ Spanda explores how NPCs in Unity interpret the same event differently based on 
 
 CDE detects deviation, Kingpin decides whether an operation is authorized, and the gateway enforces that decision. The local MCP developer preview shows both a permitted fixture read and a refusal when a lease is required.
 
+- **Download** [Kingpin Tasks](https://github.com/putmanmodel/kingpin-tasks-downloads/blob/main/releases/README.md) for Apple Silicon macOS and VS Code Copilot.
 - **Run** the [local MCP developer preview](https://github.com/putmanmodel/kingpin-governed-mcp#run-locally), or **try** the [browser demonstration](https://putmanmodel.github.io/kingpin-weak-signal-demo/) to explore how attention and authority change during a scenario.
 - **Inspect the runtime** in the [gateway architecture and limited SDK](https://github.com/putmanmodel/agent-tool-governance-gateway).
 - **Evaluate the evidence** with the [Agent Governance Test Harness](https://github.com/putmanmodel/agent-governance-test-harness), a separate evaluator for authority transitions such as revocation and retry. Its documentation distinguishes recorded assessments, synthetic controls and live qualifications for specific integrations.
